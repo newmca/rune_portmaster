@@ -1,0 +1,41 @@
+{
+    "version": 4,
+    "name": "runeclassic.zip",
+    "items": [
+        "Rune Classic.sh",
+        "runeclassic"
+    ],
+    "items_opt": [],
+    "attr": {
+        "title": "Rune Classic",
+        "porter": [
+            "Rune Classic contributors"
+        ],
+        "desc": "Rune is Human Head Studios' 2000 third-person Viking action game, built on Unreal Engine 1: fight with axes, swords and hammers through the myths of Norse legend as the warrior Ragnar. This PortMaster package runs the Windows Steam release of Rune Classic (v1.10) on its own: runeloader, a small Wine-like loader, maps the game's Windows modules into a 32-bit process and supplies the Win32 functions they use on top of SDL2, OpenGL ES 2 and OpenAL, and box64 translates the game's x86 code. The game files are not included.",
+        "desc_md": "Rune is Human Head Studios' 2000 third-person Viking action game, built on Unreal Engine 1: fight with axes, swords and hammers through the myths of Norse legend as the warrior Ragnar. This PortMaster package runs the Windows Steam release of [Rune Classic](https://store.steampowered.com/app/210950/Rune_Classic/) (v1.10) on its own: runeloader, a small Wine-like loader, maps the game's Windows modules into a 32-bit process and supplies the Win32 functions they use on top of SDL2, OpenGL ES 2 and OpenAL, and [box64](https://github.com/ptitSeb/box64) translates the game's x86 code. The game files are not included.",
+        "inst": "Requires your own copy of Rune Classic from Steam (app 210950). Copy the contents of the Steam install folder (the folder that holds System, Maps, Textures, Sounds and Music) into ports/runeclassic/gamedata/, so that ports/runeclassic/gamedata/System/Rune.exe exists.",
+        "inst_md": "Requires your own copy of [Rune Classic](https://store.steampowered.com/app/210950/Rune_Classic/) from Steam. Copy the contents of the Steam install folder (the folder that holds `System`, `Maps`, `Textures`, `Sounds` and `Music`) into `ports/runeclassic/gamedata/`, so that `ports/runeclassic/gamedata/System/Rune.exe` exists.",
+        "genres": [
+            "action",
+            "adventure"
+        ],
+        "image": null,
+        "rtr": false,
+        "exp": true,
+        "runtime": [],
+        "store": [
+            {
+                "name": "Steam",
+                "url": "https://store.steampowered.com/app/210950/Rune_Classic/"
+            }
+        ],
+        "availability": "paid",
+        "reqs": [
+            "analog_2"
+        ],
+        "arch": [
+            "aarch64"
+        ],
+        "min_glibc": "2.29"
+    }
+}

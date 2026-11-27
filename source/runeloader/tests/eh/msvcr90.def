@@ -1,0 +1,23 @@
+LIBRARY msvcr90.dll
+EXPORTS
+__CxxFrameHandler3
+_CxxThrowException@8
+_except_handler3
+_except_handler4_common
+??0exception@std@@QAE@XZ
+??0exception@std@@QAE@ABQBD@Z
+??0exception@std@@QAE@ABV01@@Z
+??1exception@std@@UAE@XZ
+?what@exception@std@@UBEPBDXZ
+?_set_se_translator@@YAP6AXIPAU_EXCEPTION_POINTERS@@@ZP6AXI0@Z@Z
+??_7type_info@@6B@ DATA
+??2@YAPAXI@Z
+??3@YAXPAX@Z
+??_U@YAPAXI@Z
+??_V@YAXPAX@Z
+_purecall
+memcpy
+memmove
+memset
+malloc
+free

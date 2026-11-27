@@ -1,0 +1,13 @@
+# Built or fetched by source/ scripts (see README.md, "Compile")
+/build/
+/Rune Classic/
+/runeclassic/box64/box64
+/runeclassic/bin/runeloader
+/runeclassic/libs.aarch64/*.so*
+/runeclassic/gamedata/*
+!/runeclassic/gamedata/README.txt
+/runeclassic.zip
+
+# Core dumps and runeloader build output
+*.core
+/source/runeloader/build/

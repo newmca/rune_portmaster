@@ -1,0 +1,43 @@
+# gptokeyb2 mapping for Rune Classic. Every button sends a key; the key
+# bindings the game needs beyond its defaults are in config/User.ini.
+[config]
+repeat_delay = 500
+repeat_rate = 60
+mouse_delay = 16
+mouse_slow_scale = 25
+deadzone_mode = axial
+deadzone_scale = 10
+deadzone_x = 6000
+deadzone_y = 6000
+deadzone_triggers = 3000
+
+[controls]
+overlay = "clear"
+
+# Fight: attack and defend are the mouse buttons, as on the PC.
+r1 = "mouse_left"
+r2 = "mouse_right"
+l1 = "q"
+l2 = "x"
+
+a = "space"
+b = "c"
+x = "e"
+y = "f5"
+
+l3 = "v"
+r3 = "b"
+
+start = "esc"
+back = "enter"
+
+up = "5"
+down = "6"
+left = "7"
+right = "8"
+
+right_analog = mouse_movement
+left_analog_up = "w"
+left_analog_down = "s"
+left_analog_left = "a"
+left_analog_right = "d"

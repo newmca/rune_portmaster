@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Rune Classic.sh</path>
+    <name>Rune Classic</name>
+    <desc>Play the Viking warrior Ragnar in Human Head's third-person action game: fight with axes, swords and hammers through the realms of Norse myth, use the power of the runes and face the gods themselves. Requires your own copy of Rune Classic from Steam.</desc>
+    <releasedate>20001026T000000</releasedate>
+    <developer>Human Head Studios</developer>
+    <publisher>Gathering of Developers</publisher>
+    <genre>Action</genre>
+    <image>./runeclassic/cover.png</image>
+  </game>
+</gameList>
